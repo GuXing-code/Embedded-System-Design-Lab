@@ -6,4 +6,5 @@
 实验2和实验3静态照片应该是够用的，无验收视频
 ---
 实验4—MEMS传感器的使用
+https://github.com/user-attachments/assets/47ff82f0-85d2-4c2d-bd2f-d55a42f9573c
 ---
